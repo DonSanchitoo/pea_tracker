@@ -1,49 +1,149 @@
 {
- "updated_at": "2026-11-28 00:38 UTC",
+ "updated_at": "2026-11-30 16:59 UTC",
  "errors": 0,
  "items": [
   {
-   "title": "Asian Stocks Rise as Investors Shrug Off U.S. Tariff Plan",
+   "title": "« Black November » : les 5 mouvements majeurs qui viennent de donner le tournis aux Bourses mondiales",
+   "source": "Les Echos",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxORW8xNGYydHM4dTUxUWttdFI5QmhtN181YTRvTmhfUHZ3T1dxQURHXy1ULXpFdWVWQTBjQUdkRk1SSi11VXZPU2x6T3d5UXdqRl9FRGN0cE9EVjZFVGdfUDFWM3BIWU5rTVljakVIV3BkQ2l1MENYTXpTNXAzRnZ0X0hfdVZfbDVNSzk5OWlXUkhRR2IwT2JTeUNaZ1V2clVhX2JoMDJRV3daZFgxcnYzZlNvRno1c2lzWGVCcVZxNmdzZ2tLVEV3dm9HMDVnYWcxcjNTcnF0R3lER0w4dnU4SjY1Nk95eVZBUUt1TGsyWFJDU3BG?oc=5",
+   "date": "2026-11-30T16:58:01Z",
+   "lang": "fr",
+   "score": 33.5,
+   "tickers": [
+    "DCAM.PA"
+   ]
+  },
+  {
+   "title": "Americans Are More Exposed to the Stock Market Than Ever Before",
    "source": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMFdYai14Q0VyLWZhd3EwN3lxOWNzRklQb0FDNlI0UHFDbWFKWVhIdTg0Wnh3OGQ1d2VkSWxhenJWdWV3a3lWWmVDNC1HS3pQRDdqdU5nbkNTZTB3Ry00TTNPRVZHQWpwTzRiUmVXcHZmWk5MRmp5dEU0RWpPN3hvYXh6VlZfdTJVT3pNeVNRSXJxQTNBN1otSw?oc=5",
-   "date": "2026-11-27T18:28:15Z",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwajBpX0pHSkQ3RFZLUTFTZlN4Um0xdWFJOEhJd0ZaT2VYQmVpeEEtWVBqdVZ2YnVyNkUzTC1pMm9mSGd2ZGFwQkZWd25iSHZRV1lYZUpFM2tnVTU3VjNsSXctWTRMM2tuT1BIMk1IX1ZHN2tt?oc=5",
+   "date": "2026-11-30T15:00:19Z",
    "lang": "en",
-   "score": 33.11,
+   "score": 33.38,
+   "tickers": [
+    "MARCHE"
+   ]
+  },
+  {
+   "title": "Global Stocks Rise as AI Trade Extends Comeback: Markets Wrap",
+   "source": "Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVHNvMndKSWJRSklyMW01NmZlOVVfRkVyR05HS0pvT3VEVzNldmM1dmc3UG5vQV94S2F2SkVDVWZrdHBnZXNFQ3hwNVFEZjZjbTBXOVR0dTdQOXlfVDdXTmFyd2hoRThFVlNkX2tfb3hrV0hGU2Y4TFFFRXNaa1NaZG93TGdybFlvZnl4WHhERjdKdXVV?oc=5",
+   "date": "2026-11-30T13:37:35Z",
+   "lang": "en",
+   "score": 33.29,
+   "tickers": [
+    "DCAM.PA",
+    "MARCHE"
+   ]
+  },
+  {
+   "title": "Watch Global Stocks Build on Best Week Since 2023",
+   "source": "Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQ1FWRlNpY0dTcUJXVnU1d3dZTGl5YkFkMkJSc1VqTjNnMkVoMFRpckR5NVFGdmRsekhtbHJ5T0xsY0k5UDJJWFE3ZTNfZVlhRVlWUWRvNVdHSkxjRy01QnJNWGMyYUtjMmw3dVRTdVBKbnZUczBtM21kTnJyZnhnbG40NEE5WTQ?oc=5",
+   "date": "2026-11-30T06:11:49Z",
+   "lang": "en",
+   "score": 32.82,
+   "tickers": [
+    "DCAM.PA"
+   ]
+  },
+  {
+   "title": "Asian Stocks Rise as Chips Fuel Tech Rally",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUFBsdDVtbkVPVDBUVkxWak9QQUtzeHo4Y1VUVUNkSVUzdHRMTG5lVkhYV0htYXFjV2xwYm52UFRFVHg5bThwaXdCb0hyTjM0Xy1NZlF4MGdObG9ueE53MVhERzZpcFF4VGhZOHpTV25SWVozM0FNMFRNOXU3VUpPWUJ4Q2x3Rk1tdF9ydEpVSQ?oc=5",
+   "date": "2026-11-30T02:42:00Z",
+   "lang": "en",
+   "score": 32.61,
    "tickers": [
     "PAASI.PA"
    ]
   },
   {
-   "title": "Retour au vert pour le Cac 40 dans un marché toujours très volatil",
-   "source": "Les Echos",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNTJVcnhTT0RxdHFoVmxIYTRYU1otdzQ1UmlDcmRGSUhzdHVpSEk0QkxMY3Vyam5CSzliajNhazlnVnFxU1ZVLUZwenpaZVFXS3hhb2dFazJjTzZkZndZZVpWMTJNR0w2VzVqMFNPRXpJYjU5N0xvb1g1RnkycXRoeXd3cXJzeTVRWlpuWG1YQkVZZi12czlHZHZIRmUwWjhiVTJZWjA2NXhKWHhMQUk5VkF6QkhtbXpSR0Q2MUxDQ0NZeElFTVFRZlZUdm9JZ3NBaUpj?oc=5",
-   "date": "2026-11-27T17:35:09Z",
-   "lang": "fr",
-   "score": 33.06,
-   "tickers": [
-    "MARCHE"
-   ]
-  },
-  {
-   "title": "Trump Can’t Rescue the Stock Market. Here’s What Can.",
-   "source": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUkpRejhPeEh2RnhWZndBWFpzM0pBNVBpaVVpOVBMaGVPSW9oVlgzU3hNVVBqTnZWejQ3QlpYX3BheFh2M3RwanhvdmZESll0UDI4eHRYUEJIUUtYSDB3ZmxNdDNQSVJsZWgybW1VT0RSSWpUb1drY2ozY2E5VDh0OUxxME5oenctV0lpWE1xYk9kY21Zal9jVA?oc=5",
-   "date": "2026-11-27T10:30:00Z",
-   "lang": "en",
-   "score": 32.62,
-   "tickers": [
-    "MARCHE"
-   ]
-  },
-  {
-   "title": "Wall Street ends higher as battered AI stocks gain in volatile week",
+   "title": "Emerging markets will overtake developed economies by 2034, report says",
    "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVGx5dUNYcGtCM2ZGUXB0RDNfNzF5TkNJNEctdjFiak5JRHExWWZVODg2c3hDcDZCUjdpWGpVYUg2bFE4UE5NQVJZUk52UzZGS082TTJiRWN4MTVxQlNXSTlmWnkzXzlyUzJONjlGSkNzVFNFSUlvRTRXQWxpbC1mQ2llcXRWWEIwZlpnVjBDZy1LcXU0MGc?oc=5",
-   "date": "2026-11-27T07:34:00Z",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQkp3VHJWQjJlbzJpSFV0MmxFWXhFcjRxbFV4OVdxUmgzdU1EbUpyVGRaZG9HMjZPRVp1bG5VU21QdFpBRko1d1BUZnZqejlmLWhZR1pkODduQVVMWXRfOVlaLWh1VGdKQ3V3RjNNMXRGdWdwZmpvUzNtbHdFM0FXS3k5VmhvQ3ZQUmVxOUNLMXNKUW1HUTIxNFlMN1Y2MEptLXF3TTJCOTZ1NVB1NGYxVXNzX3FiZlBCakE?oc=5",
+   "date": "2026-11-29T15:03:00Z",
    "lang": "en",
-   "score": 32.43,
+   "score": 31.88,
+   "tickers": [
+    "PAASI.PA"
+   ]
+  },
+  {
+   "title": "Americans Have More Riding on the Stock Market Than Ever | The 10-Point for Nov. 28",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTGxvUnZ5ZzFjeGc0VkJSZDJaTlA3Rk9reGc4R01kYVVqa1Y5LWFfTjBKWHBqblpOU2hSbUhKUEgtTG5GSzNqRGRTZU9wSE1vTE9lT2R5V3pQY2VjTkVwQjlka3JiNC1qbFJ1WWkxZlRuc29xYUwyNmlMTUNzZXlCSHFhYm5lVmZKRnVyNV9ObHVRT1dRX3c?oc=5",
+   "date": "2026-11-28T12:02:00Z",
+   "lang": "en",
+   "score": 30.19,
    "tickers": [
     "MARCHE"
+   ]
+  },
+  {
+   "title": "The Board Ties Complicating a Potential SpaceX-Tesla Merger",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZG95dDBYOWo3eEdYQWRpU2ZMMFJhUE9STnhZYTZPWnFDdV9pUHpuMDFYbVRIcGRnSnAyajBHV2R2TUE5UUpFOWlDRjZ3UWhCMXB4MHc3UWFCR2NtclJXU2pubDJBQ29TR3JtQ2d5R1NSNkJzeG9wZllCekFQTzRCQjNnZE5TOHFucWpFUTFjZ1l3SFNkazE5ZA?oc=5",
+   "date": "2026-11-30T10:30:00Z",
+   "lang": "en",
+   "score": 30.09,
+   "tickers": [
+    "MARCHE"
+   ]
+  },
+  {
+   "title": "StanChart to Arrange Rare $600 Million Emerging-Market CLO",
+   "source": "Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSVdoeDlNeVVtMk5oQXNVV2xkdXFtNFU3bTNNMWgxVVRHR1JpbmRnQTBmNTJOUWtqYkI3U21ndjdOMnF4OS1pelVTc1RpcXZWYmVfR25uY2xicGJjOXI1Y2o4WjF5TWVrZmxXUk9fOE1aVUNHVWNNTmhlcU1PQjluVnUzUjAzdlRleFR4Y0Q2bGRuUFl3OWVsNURNS2R1WmdmQXN2VlhuWG91V0Zyem4tc3R3?oc=5",
+   "date": "2026-11-30T07:58:00Z",
+   "lang": "en",
+   "score": 29.94,
+   "tickers": [
+    "PAASI.PA"
+   ]
+  },
+  {
+   "title": "USA-Les valeurs à suivre à Wall Street",
+   "source": "Boursorama",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVmtwX0JubWlnZzVqd19xV1pVQ0d0NGQ2cWFFcVl2RGRSdmE5VERySHZreGoxOGQyVU1DWlpMNF9jMUxvN0ZhM0NXb3lNRkMwb0VKdGQ0a1I2XzR2S0xKaDBBWlhoOFd4MURfVUZiVmZmNnItc18yeUp6LTBQQ1ItVm9iOHRzQnVBX3I2N2l6OTFhYXFKV2JEa09kZ29QWEo4eTl1NzJXUW5uUEIzM09xS3NrZXdYaFXSAbwBQVVfeXFMUDE1bkdEMjZmdmdzTUpDMXBoakszT29maDd5UC1mdjR0MTdqM1oyWmphQTlJOFV3XzFLNFFUYTNLZ3NyUFVla01oOVk2SXFPZHJLTjFhRE1EUC1xb2JCWU10b0JHLVprRkJyNFRfZFVLVkctbFAwMEtmX3NRT2RUTWhVUExRMC1VdGkxOUpjRDFYRzFWTEJFZUZ0S0VlZFZ4dDRzaWllM3luU1U1a2dYOUVRMmtJV1lOeFRlSl8?oc=5",
+   "date": "2026-11-30T13:00:00Z",
+   "lang": "fr",
+   "score": 29.25,
+   "tickers": [
+    "MARCHE"
+   ]
+  },
+  {
+   "title": "Wall Street vue dans le vert avant les auditions du DG de Nvidia, l'Europe poursuit ses gains",
+   "source": "Boursorama",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOQjdIOWMyVW1rYnVSZi1ZMlVxQVY0bmxxT3kxRDhNODMyc3BjVjV1QUduUXNoX1B5LUpLN01SY3lhSlFLUE4zREJIRV9aeEJWSWdWQ2lUVEx5aTNsVnZORXZqSjBuM1N1dnozY0V5WkZyTUtZUGlyckR2MHYxc0RXWGd3Si1vY1VSVHZ0RmdTQTdtRFRZYktOVzdLLTVoUHNUa0MwNk5CaXhmVTN3QVlUa2J5RkVWTXNrYjk2R29rdG40Y21IcE56WERia0FjX29OUVJubDFNWXN1dkFjM2VWWnF3VHJQNVJWR19zczBKWVBQWkhZdVVSV2Q5MUU2RnPSAYQCQVVfeXFMUHUtM0c5NF9zcDJ2UXpOZE1ZVVA0aW5QUUxIcVlYUU13T1A0NU8tWHpGRXlwYUowQ3cyUWlpaTRaWHRTOE5yQ1FKWHc2NjJUandVWHIwOEJXbTJaTFBjRWlua1dKakFfY3dQWENUQ3ltVnBqNllsTG5qSWpaMmM0eUNOSkpUMGhfMFlVa05HZ1lTQ0hoYngxWGZUdmdSbGRNQzhGcmI0VG12Z1FPay0wWW1pZDJmUEJ0Y3JmUF9Jb3poV3FHWVhGZEtobnZGQVZCVW93RFBVUkVlSTZWZXlDaUdSdjFmencwZVRYRWZOZmd5RWRiUGdBdm9RYjBMZlZ5d0NPXzk?oc=5",
+   "date": "2026-11-30T12:46:38Z",
+   "lang": "fr",
+   "score": 29.24,
+   "tickers": [
+    "MARCHE"
+   ]
+  },
+  {
+   "title": "TOTALENERGIES : Sous les résistances, une consolidation est probable",
+   "source": "Boursorama",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSHg1WFJDZkVCNnBvZUdZU1RobFk0X1R3Z09YNDRJbW1vMTVuZktuUGZJT09sZ001X0RVbjVvWk1WZG91OUdjUWswX1VDQ1pjTld3ck5yaHRZQjlnTk9OQWJyWXVBM1VHekdkeFN5SFZLcEFrZGU5MXV6aUlQTG1rU1NIUU03MkNEcENLanZKTjJURTZtNy1uVzNwUjNpTHNKaWxUV2ROa29hMmxKU2hkaUdfeTdoM0c2OTNreXhHcDVZUVd4NEkwQzZLRk50TnNrVjVsMklSelNKVjVXMW5tctIB4AFBVV95cUxQSHg1WFJDZkVCNnBvZUdZU1RobFk0X1R3Z09YNDRJbW1vMTVuZktuUGZJT09sZ001X0RVbjVvWk1WZG91OUdjUWswX1VDQ1pjTld3ck5yaHRZQjlnTk9OQWJyWXVBM1VHekdkeFN5SFZLcEFrZGU5MXV6aUlQTG1rU1NIUU03MkNEcENLanZKTjJURTZtNy1uVzNwUjNpTHNKaWxUV2ROa29hMmxKU2hkaUdfeTdoM0c2OTNreXhHcDVZUVd4NEkwQzZLRk50TnNrVjVsMklSelNKVjVXMW5tcg?oc=5",
+   "date": "2026-11-30T07:33:00Z",
+   "lang": "fr",
+   "score": 28.91,
+   "tickers": [
+    "TTE.PA"
+   ]
+  },
+  {
+   "title": "AIR LIQUIDE : L'indécision domine",
+   "source": "Boursorama",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVUVvWXQyd1piS2FVcUNKb2hMT01WSVcxVkJQOFdSN3V0ZXhZSURqZ1o2MUd4YXpibUFEbV9uTWoxaWtJT0xZQV80R0RjRWN2dF9jQXVlZ2R1QzFyQVl5OHkxUFVIWkFBTkM1ZVVrYnJHblpZU0VTMUNDSU1abW8wSEdvOVFCTTdUbTczc3pFeEctZzl5U2EtRDlwNFd0OGhaNVR6TGVnLUVRdjlmNnVSWmJkMNIBswFBVV95cUxQVUVvWXQyd1piS2FVcUNKb2hMT01WSVcxVkJQOFdSN3V0ZXhZSURqZ1o2MUd4YXpibUFEbV9uTWoxaWtJT0xZQV80R0RjRWN2dF9jQXVlZ2R1QzFyQVl5OHkxUFVIWkFBTkM1ZVVrYnJHblpZU0VTMUNDSU1abW8wSEdvOVFCTTdUbTczc3pFeEctZzl5U2EtRDlwNFd0OGhaNVR6TGVnLUVRdjlmNnVSWmJkMA?oc=5",
+   "date": "2026-11-30T06:06:00Z",
+   "lang": "fr",
+   "score": 28.82,
+   "tickers": [
+    "AI.PA"
    ]
   },
   {
@@ -52,42 +152,64 @@
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcnRDczhFTDhaVXp4YmhscHNzZ3M3Z2JIVkNtdXJoQlJxai1BYnVtczd2Z3B6LThnRUVaWUxtVllXZnZWY0gzWVdTUlJSOFNMVXZfSWEwX2wyUVRnWUVtcVJlY1E4eXdaSk5wNDV2Z0lMSlBuUm13dy1saXp6ZlhLTTdBNHVLT1huOGpjYXNFbWtVdw?oc=5",
    "date": "2026-11-27T05:53:00Z",
    "lang": "en",
-   "score": 32.33,
+   "score": 28.31,
    "tickers": [
     "PAASI.PA"
    ]
   },
   {
-   "title": "Global markets rally as end of bruising month approaches",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeDB1T1E2SVA0LVpuZFR6d2d5dWFobkEwdkN5aFVmZUZKN1pSVWExbEJzWlZhV0tKcklRQ09yZlFTZklkLTBNSGFwbHBfbHR2SWZoQTdXcWtFdEViWGdQamN2a0JjWjZ4M0Mydmlpc1lrQUdYaFBNVkFBdTQ4djVpbjZrRQ?oc=5",
-   "date": "2026-11-27T02:01:00Z",
-   "lang": "en",
-   "score": 32.09,
-   "tickers": [
-    "MARCHE"
-   ]
-  },
-  {
-   "title": "Hawkish Fed poised to raise rates despite stock market turmoil",
-   "source": "Financial Times",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNREd0RUx1TTJiVHRreUdrdTRYNk5HdVNmMFp4SURfa3c2S1NmalFseWJ5VnZqWkxJZ1gzR1FtZkNjZnJWRzRrU05hNUJCYVhOdGk2RzJRU1NiTVRnYXd4bThxWlhZSmpsMzlGMXZGc0lPaFo3R0FydU5fYkc0Y1c1U0pzSUY?oc=5",
-   "date": "2026-11-26T14:58:45Z",
-   "lang": "en",
-   "score": 31.4,
-   "tickers": [
-    "MARCHE"
-   ]
-  },
-  {
-   "title": "Le Cac 40 prend de l'avance sur le Black Friday, les investisseurs cherchent les bonnes affaires",
-   "source": "Les Echos",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQNi1oNzdPdkk4VGdhRWdKaVdHSE8ySTkzb3Fza0dGT0V3YnpmNlVqMGFLd3pacGF6QnVrZC1ZRlYwSDlFZHRBQTBKRmJQMFVtaHRmNkRUMVdFSFROVExTbWg4TjdveTBiSnNrMVhrUXo3TVlVTWV2RGZXNzJoQkw2YjZHNVlrQ2F6OWhVc3ZrMGtrMkRzTThuWGFvU2x6REUwMGt5NW5uMXIzWjh1UEpHb1VqVXZNeXRJSmY5RkduWjVZUW5zQnJLdGRTemdocUlJM1RQZUJnckxQbDl4WDNXcnFFdERNaG1QemtRY2MyNmNTZFNqeEtzaQ?oc=5",
-   "date": "2026-11-26T14:06:54Z",
+   "title": "La semaine à venir à Wall Street-La volatilité des marchés boursiers sera mise à l'épreuve par les chiffres de",
+   "source": "Boursorama",
+   "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOVEg3N0pGdUhwWGFIa1JlUlFRcXRFSHhiQ3JKQlV3Uy1sTTZITWp5NEhkaENlT1NlWVRUZC1LWTk1YUp6N1FnMDJlQzBRVHloTE9xS1Y4c0duc0NiREEySlpSdkQ0NU5MdUFrOFZUYmRJNlpXLUpTTXZtdlljeTZ1SEJHN1d5bWVTTzF3RUg3XzIyNzZNb2gwUlUzcmRJZW1jM2JXb3ZyVlZvdTZkdzlESjNHV3dRUlZDa0tsUHdOb29jcDFiQ0ZYSC1lWFlrandtdV9YZGJTeW92aWdkcmtEa2pGMGVGMXNTOE9iUG83b1pYaUhBSmd2UVpkdG9UT0N0Vm94NzFnR2xzWXNDbUZKQ3JWdUZsUVVYeWxyWkV3UEQwSXlNSGh0bnptVF9wTXgxbDRqYkFuTUQyYndWb1R1ZmV4N2VKT25PQ2hqbU4wXzJWeHJSaElJZElTN3B1cFk5dXh2YtIB6gJBVV95cUxOMlRyejRFeGJOSl9QemhDdkpsT3lLV0VEQTdlX0RxcmV5MlBSSGpZT2ltUHAyT0VkVE1wRjktb1J4eGNYekJkNTRvLURfR1JDdndJSUdfbEltempQekRlUld2U28wb0FUdWxmbmRheVhsbjRTREV3S1RGTFNrRzlkbmpsdXBIM1lDZUszZm0tenROSzJzdEZYNXBaczRZZ1NZdnVZT2hDek5sU2ZVVEZsa0RvTnFwZGhjNkJKZF9hb0VFb1J4dTI2N3ZJRWVjU2VrM1gtQ3RMNWNHMkZyeDdFeUV1YVQ1SUpHNkx1QlpCdDZybTNVd2FSaUlRd1BRV1NQLWxhYm8xdmtxQVl2dWZ4aHBHek9tcFRtcTRla1VlNHozTzN1SldXMVdqcFdpRG5aQnZ2VHIxNlhUVGFtRndodU5KYkdvUlZ3azY2UTBELTh2dzFFVTVRUzN6NXlFOENhZ0ZiVjIzd2czUQ?oc=5",
+   "date": "2026-11-29T14:00:51Z",
    "lang": "fr",
-   "score": 31.34,
+   "score": 27.81,
    "tickers": [
     "MARCHE"
+   ]
+  },
+  {
+   "title": "Global stocks climb after volatile US trading over AI risks",
+   "source": "Financial Times",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNN1EtdVRVQVpNNk1LMXlnU3VGekYwX3Bjb2tkNE93eGYzakJQTXJFYjB2UHFLV1U2Nk0zbF9vUGhZbXhqVU1YZGJ4TzlwOENUbVozelZzX0xYTWdqOFg1NEFudmRCOEp6ZVRvOE0xdEV3M3pXVU9BbEdzTlhoZGhqa0l2VTc?oc=5",
+   "date": "2026-11-26T16:49:54Z",
+   "lang": "en",
+   "score": 27.49,
+   "tickers": [
+    "DCAM.PA"
+   ]
+  },
+  {
+   "title": "Wall Street dans le vert, l'emploi et la Fed en ligne de mire",
+   "source": "Zonebourse",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxON3NNVmFBN0ZpNkpfcUpFYmRlN2pFZkJiTGwzTFk3ZHB5a0taOFFkSFFhRWktV2JSN0cya2RBcFRydDE0c1l0TGx3Qng0aXpnbUZ1bDNJSUV0VS1peEtzcktLQVI1Q2Y2ZGwxUzY3X2xyWnEwWjlJN3dIU3MxOWxOR05OcHBLX20wTmJrN21fbWZDOHd1TVNSVE5FSFdaUFlORkM3NjlOTFBUZU9NQXYtdUtnTms1Qnp2SktVSHV3?oc=5",
+   "date": "2026-11-30T15:38:18Z",
+   "lang": "fr",
+   "score": 27.42,
+   "tickers": [
+    "MARCHE"
+   ]
+  },
+  {
+   "title": "Point recommandations des analystes : L'Oréal, Sanofi, Air Liquide",
+   "source": "BFM Bourse",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWHJvQ1ZxeVNqQzk2RTlURW5PNTh6Y1J6dUtnNDJRYVhNRjA5NFM0alV6aWtfNTFyY1dYMnUwMVRtNUpfTEFCbG54cWRIMDhnQW5OU0FfcnVxYkRXR3J3RWhwamJQRXdKSDFUcDBYZTdjOWh4M2c5U0RKeGRRcXp4UUtLU192dlQ1a21UNV8zZXVwWWpOTm5NSTYtLVhEMkVyMmRUWUhGVDlINDNRZ3ZETDQxNU83N1lWWWNQNHduODhTemY3?oc=5",
+   "date": "2026-11-30T08:30:05Z",
+   "lang": "fr",
+   "score": 26.97,
+   "tickers": [
+    "AI.PA"
+   ]
+  },
+  {
+   "title": "Air Liquide : Deutsche Bank maintient sa recommandation d'achat avec un objectif de cours relevé de 203 à 212 EUR.",
+   "source": "Zonebourse",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQRzVvODBlUFp0M0lPRnFiVnVuVVF5VHNKc2dJdlpiNkhXS096dG1nX3dvU1drd3Nka2Y1a1c0TFFESzlCWHQ1Tzg1T2NQaDdVaW5wSEVKOWQ4ZkFWLS1YNmlkNnVzRUpaTWtXa2ZQZHd5bFRYaTZjQUFSY2lSLTkwZ0xUQWdqVFJkMWFmajBOMm4xM19OZnNVcGs5VzNmSDV5RnZCRDBEVUF6cC1BbGcxZ1RlVF9fQVNzWW8xaE1iUTV1Qnhhb3RBakI3bGNEQkhwdjdrSHlOLTRiNXd1bEQwZ2MxOEh6bVQ1SW9vTDVjMA?oc=5",
+   "date": "2026-11-30T07:27:39Z",
+   "lang": "fr",
+   "score": 26.9,
+   "tickers": [
+    "AI.PA"
    ]
   },
   {
@@ -96,32 +218,9 @@
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNXF2NHFjY1pRSFBSeE8xbXY3c2RyX0k5bkRldjlVSGx2VU56NkRHSmlmRTM0NzJ4eldPNlpibzZPcVZ2MFo1anhsTVgtcWV6Y2xiWC1PYTZMVjFqa0VXc01BeF9RUHdoaEV2eFgwWHVQWWxlSWN3ai1PaHpWVGlVa2lDaDRVOU5ZLXNwWHRaMEQ1MnFWOFBuQUxqMGR3T0xtRzhwS2pGM0ZIVXU3dEU2VzktWQ?oc=5",
    "date": "2026-11-27T09:17:35Z",
    "lang": "fr",
-   "score": 30.54,
+   "score": 26.52,
    "tickers": [
-    "MARCHE",
     "PAASI.PA"
-   ]
-  },
-  {
-   "title": "Global stocks climb after volatile US trading over AI risks",
-   "source": "Financial Times",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNN1EtdVRVQVpNNk1LMXlnU3VGekYwX3Bjb2tkNE93eGYzakJQTXJFYjB2UHFLV1U2Nk0zbF9vUGhZbXhqVU1YZGJ4TzlwOENUbVozelZzX0xYTWdqOFg1NEFudmRCOEp6ZVRvOE0xdEV3M3pXVU9BbEdzTlhoZGhqa0l2VTc?oc=5",
-   "date": "2026-11-26T00:58:13Z",
-   "lang": "en",
-   "score": 30.52,
-   "tickers": [
-    "DCAM.PA"
-   ]
-  },
-  {
-   "title": "World stocks tumble as Trump tariffs rattle markets, AI rally fades",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRFVsTjFROGtER0loSkZOcnF2NDRLUWFmcjBHZ01ybE51N19idjFFMXI1dnFqZ21JYS1HVVpicTJ1V1RfVU4zd3pkVEZMWHdqMUJWRENOQWJ2VjFqT1Y3WS0xYTV3bzd2RnRraFhtOVpzVE9yYThzdV9tdWxJbUpjNzFraw?oc=5",
-   "date": "2026-11-26T00:28:43Z",
-   "lang": "en",
-   "score": 30.49,
-   "tickers": [
-    "DCAM.PA"
    ]
   },
   {
@@ -130,53 +229,75 @@
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORmhUS2hfSENsVnNTc1FUcmFiYjZPSndvTnpmQzVsTDktbVEtTUpPZE9oTGFhdFRkckd4Y3VUMURSeThfSVU5NGtnc2tRbzVsVmotNlVoVUhBc0ZRZ1ZsNHhaelFXbFNxRy1lTjgxbmEzQTNwVFNMT2hldC1jejN0c0VWM0NZZ3d4Vmx6RHJUdFNwTlpmUU9qT083NkVGbTBZMW0xa0hmbG1kMlBwSDRSQm13?oc=5",
    "date": "2026-11-27T20:20:00Z",
    "lang": "en",
-   "score": 30.23,
+   "score": 26.21,
    "tickers": [
     "DCAM.PA"
    ]
   },
   {
-   "title": "Private capital investment in emerging markets jumps 19% on China tech, infrastructure",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObXBydEpObl9hXzhJNnhkZHFqNjI1Zy1xS2VUdEUzMV9fOWtKTHcteFpXS0tReVFjY3hjYXhDT1l1RExrNnVpUHQ4M3M0dUNtUGhlMHV3d3dhZTlhWEh4ZjZyNkstUzdpbmdIMmczRGFObUFoWlprNi10cGh6eFN5YW1KVWQwZ3QxLTBxT2xvMUdXWUQ3SEhySXRpV3Z3ODZVaDgzTVE0bkVGQUJmSDcxeklPbWNEZlR5Y3EtbHB4c19aWEoxaVYyMw?oc=5",
-   "date": "2026-11-25T10:50:09Z",
-   "lang": "en",
-   "score": 29.64,
-   "tickers": [
-    "PAASI.PA"
-   ]
-  },
-  {
-   "title": "Asian Stocks Lower on AI Doubts, Tariff Jitters",
-   "source": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcDJ1MnFNV1NLNlMxbENCQUxMcTYxQm5OWEZ4WHlSWDJIaU12aTdYZGh4VmRPX1pWV096MFA5WU5zT2FQTTlKRXlvV2lrNmY5Ul85Z1ZRaVFrZDVRRW9DQ1BzU0M2cVRQRWxFbE4yaDFTS0hBRUVjZnVUZGQ4Z25XZWNLajFCY0xubkVNQlJLcmJpZE9vMGg3M3hNR1Z5Zw?oc=5",
-   "date": "2026-11-25T05:52:00Z",
-   "lang": "en",
-   "score": 29.33,
-   "tickers": [
-    "PAASI.PA"
-   ]
-  },
-  {
-   "title": "Wall Street termine en hausse alors que les valeurs de l'IA, qui avaient été malmenées, se redressent au cours",
+   "title": "L'Asie cède à nouveau aux sirènes de l'IA",
    "source": "Boursorama",
-   "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQdkVRZFJPUDJMekF3UHZlaWdXR1kyQVlvUWVBRFRDdUN1Z3QxMXJSMFZYbUp5QzYtcTNRZW9LdjZobHphZjBZMERHbUt5b2hDcHlkUTljblZyeHlCY05oOUtHY2YzUm9OV2ZFREJ3X0ZDZFhndlYtWGdXNVZCT05lbDF3Q2pOdE9PSFBIbmZzV0RlT1J0UlVRWDYtckxjVlNqd0hWTmZrVkJZNWFJWHRkOFl0N0FudjkwOHQzaFNZTlo4Yy11eWdMbjFKazdQd0k0NDBVT2hfUXprV3g2TE9HOXZHM05jMi1MajRrYnF3aHVtX1hSN2c0RTlDTUFjZVVaVDdRN044YnEyZmZzOWtyaDBTVTk3OGpoQkZCenRQNVMxVUJiQktGdE9fVE9qb00wQm4xN3lPME9Sc0ZDUFBjWmtvR0dTc0RsVWc4MXNXb9IBzwJBVV95cUxQdkVRZFJPUDJMekF3UHZlaWdXR1kyQVlvUWVBRFRDdUN1Z3QxMXJSMFZYbUp5QzYtcTNRZW9LdjZobHphZjBZMERHbUt5b2hDcHlkUTljblZyeHlCY05oOUtHY2YzUm9OV2ZFREJ3X0ZDZFhndlYtWGdXNVZCT05lbDF3Q2pOdE9PSFBIbmZzV0RlT1J0UlVRWDYtckxjVlNqd0hWTmZrVkJZNWFJWHRkOFl0N0FudjkwOHQzaFNZTlo4Yy11eWdMbjFKazdQd0k0NDBVT2hfUXprV3g2TE9HOXZHM05jMi1MajRrYnF3aHVtX1hSN2c0RTlDTUFjZVVaVDdRN044YnEyZmZzOWtyaDBTVTk3OGpoQkZCenRQNVMxVUJiQktGdE9fVE9qb00wQm4xN3lPME9Sc0ZDUFBjWmtvR0dTc0RsVWc4MXNXbw?oc=5",
-   "date": "2026-11-27T18:38:25Z",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOODI4RVRUcFR6ak45N01KTmR1UWZreWJXX3VPenlZYXhiN2xqeE5sTGZJNzg2NjB3SzBFTzE0UmZEbGx3U1NfbWdlTzhvaG5EWndXMXlfSkw5WnVudGNCbEJhY19rZDB5V2hENmVyYi0yaW9YazJpS2lNd3c0VGNRLUZXUUlMaDlUU05SdVVOZGdjNXZ3c29WbDFwZ2ZGOHZBNTFPWmZSY2tOWWtmQ1dqSFE0MDNSSHVlREFFaUNiZEfSAcABQVVfeXFMTjgyOEVUVHBUempOOTdNSk5kdVFma3liV191T3p5WWF4YjdsanhObExmSTc4NjYwd0swRU8xNFJmRGxsd1NTX21nZU84b2huRFp3VzF5X0pMOVp1bnRjQmxCYWNfa2QweVdoRDZlcmItMmlvWGsyaUtpTXd3NFRjUS1GV1FJTGg5VFNOUnVVTmRnYzV2d3NvVmwxcGdmRjh2QTUxT1pmUmNrTllrZkNXakhRNDAzUkh1ZURBRWlDYmRH?oc=5",
+   "date": "2026-11-30T07:52:00Z",
    "lang": "fr",
-   "score": 29.12,
+   "score": 25.93,
    "tickers": [
-    "MARCHE"
+    "PAASI.PA"
    ]
   },
   {
-   "title": "Air Liquide prépare un plan social à Grenoble",
-   "source": "Le Figaro",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOWNWVUNSUlE3MUVoaFdESVlLcHlXUTRwVm0wNXBoZS1BVWN2SEhrTndkam0xMjI3YW9PNzVTa2R4cEJyb1pFWlJQY0YxWVdSXzlQSkQ1OFAtWlV5LWV4Sk84RHM0WUU0Z2g5cHdGUXhWMjFPMFRQNVAwdzgxbFRqVlhxcU1kZWZYOUNpZTFaZVU?oc=5",
-   "date": "2026-11-27T15:59:56Z",
+   "title": "SBF 120 - Les actions à suivre mercredi: Air Liquide, Trigano, Rémy Cointreau, Renault, Sanofi",
+   "source": "Les Echos",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOZGF3YnpPSUZWNV9vTGs5UThwMlVTQjZta1Y0bXZpMXhvZkR5NndVVlRfU2Z1c1VOVnlhU2c4aVVoQlQ4U0RiUVJoZXVLVjBkQlZtcjlMTGgtWWpfNW16V0VWR2hJTm53T3RrZloxMkFUMTIwLW9RQUhhUGk4anBxYkZra1IweDR5WTVXaXA5VXVzWV9xUy1OZGhFYTc4VUhvX21fakR4R2h2aWdqN3NJVTVJeGRxakFEeENMXzhLWjh0cUJ4WlNrUnpnMVVhbWx3OXlIemtTTXpuZHF3V3l2eFpVRmJvZXphOEZkUzYtT3gxQQ?oc=5",
+   "date": "2026-11-25T07:41:00Z",
    "lang": "fr",
-   "score": 28.96,
+   "score": 25.42,
    "tickers": [
     "AI.PA"
+   ]
+  },
+  {
+   "title": "Actualités des prix BTC, ETH, SOL : Le Bitcoin repasse au-dessus de 60 000 $",
+   "source": "CoinDesk",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeVROUVdLREZpUTBxWlVWVXctNXNiYUF3ZVVOT2VOQVpwbmF3elBvSE1yOTZkU0FDNlB6WlJZaXhWVHVWMW5vR29kR2puM2FGY2U3NWRQUUNLQmp5RVZPU1FZaVNQYnp1eUdpR2o4LXVrR3Z2aWFRX2s5RWlkQjludTFGZTZBMlBwRktfbURZb2g3enFTVzJuMUpoQk9vcENEY0ZxNHlldXdaRUJFRTZDQ2ljM3Radw?oc=5",
+   "date": "2026-11-29T23:15:00Z",
+   "lang": "fr",
+   "score": 25.39,
+   "tickers": [
+    "ETH-EUR"
+   ]
+  },
+  {
+   "title": "Current price of Ethereum for November 30, 2026",
+   "source": "Fortune",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxWC1aNkFJbVYwNF9pQ2NzQ2N2ZG9CdFRoRTRvWElIXzJIelJINDJGcnVCYzlld3JLbTJ6ZGFERFFGODJtNDN1X25zZjNIQnpPdTVfQkNIWlM5TEVVZFc1bU1OU0pvU0lB?oc=5",
+   "date": "2026-11-30T13:15:00Z",
+   "lang": "en",
+   "score": 25.27,
+   "tickers": [
+    "ETH-EUR"
+   ]
+  },
+  {
+   "title": "Il a engrangé 11 milliards d’euros de bénéfices au premier semestre 2026 : avec sa politique de diversification, TotalEnergies se joue des crises géopolitiques",
+   "source": "L'Usine Nouvelle",
+   "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxOU2RnRGtjdUtuRW5DdlVxbnU4M3FBYzl2SnNRQlJGLWNTVFJoV2xrS2Y5U1N1SGxfelNhdWpsS3AwVERiYzJGZ1J1MzVFTk41a3FxY2xEUEZ3ZzBpUVZhNGh0NXhKSzR2Q21Lb0JWN2Rnc1MyMVY3a1ZnMHloWVNQMmhMa3JWUlJGaVB6cUFJbTdhYlVZNnB2d1J3RlNsQkdTa0NpRDNjZ2hhMmNIUlRqTVlUbEdQcURGZGVMQURDMmlzNWxhb2dSM1dFbHFWN2pNNWxMU0ZPVXFaSXNrVUNnN0ZPaWlnTV9sWUIzbWtSQlVhNThROHFtX1dhRTNBWHpzM3c3ZHBoRmcxdUZPb2NKN1lNQ1hhQUFhek02dUFNVUVPZkNtXzE5OS1WbWdzSDBCTF9fTGpqLW8tRDZRRGtkUkxwaXFPb0QxelU0c2c4ZFB4c0hNSk5RMDBLTUFFT2JtOGhiX3RiUQ?oc=5",
+   "date": "2026-11-30T04:00:00Z",
+   "lang": "fr",
+   "score": 24.69,
+   "tickers": [
+    "TTE.PA"
+   ]
+  },
+  {
+   "title": "Bitmine adds 7,640 ETH as Tom Lee warns AI threats could speed blockchain shift",
+   "source": "The Block",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdElXcXNfQWZiNDhEWmhKazJ4N09mb0s4VFdMUjdSaGtNYklVNWd2by1kczhCSG1aLVc0VmRsS0E3MU5fMklfWWxtRXhFSzg4WGVsQTRFZy1vZlhqMFlMWG54UE5ZY1dhQ3NKWnE2cTAxZWpEZjh4UHVhcEVZeDVIazRXekRSZEIxa3dZY083X0RyUW9iZE43RERBdnliTlpjSXluLVJHUkZQU2R3RzF4OVpRM0N2ZHFJY0w3WURLd2FHbkE?oc=5",
+   "date": "2026-11-30T14:47:00Z",
+   "lang": "en",
+   "score": 24.36,
+   "tickers": [
+    "ETH-EUR"
    ]
   },
   {
@@ -185,7 +306,18 @@
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMU9qa1FlSExfTlNPblJxckNLanRzaFBMZHJsQUMwSG5GUzhrbUMxWXdfdWNHSElVMm9yRjJjcWJPSnY3VnVOektuNjBXaldYSk83dXRCVy1ESzRCSUJ3MDFDdThtVFNicTR1TjJQV09LNk1mMXEyaGVNcl9RSWgtV19QM0VjM0xuV0RNS2ZZX2pJNWhWR1Q2ekF6S20wV05VYUFWcVQxdURuVklyQi14c2dQRVhsQndMUkZFdGNlT3UwZFEybFd1Njhxbl9Zdw?oc=5",
    "date": "2026-11-27T05:08:33Z",
    "lang": "fr",
-   "score": 28.28,
+   "score": 24.26,
+   "tickers": [
+    "ETH-EUR"
+   ]
+  },
+  {
+   "title": "Ethereum vs Bitcoin: Which Could Recover Faster in 2027?",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc08zOUV3Zml1NmhxSk81QWRNVFJNT1V2V3FzR3p5U2N6aE9DVGRoaVZNbkZTbHl2UkU2WGpKWHczbnV1NnQ0OG1JWXJfNlF1eFNUZm5DeDI1bE9mSTRNTEQ4UHc2S1FyZkgzam1sTVNOSHZ0UGdua09adDBlaDl6Y2lDdlVUV19yQmF3N0Q1U09CclJDa2tmd2duamxwRXM?oc=5",
+   "date": "2026-11-29T19:13:53Z",
+   "lang": "en",
+   "score": 24.14,
    "tickers": [
     "ETH-EUR"
    ]
@@ -196,9 +328,20 @@
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNc1BTT3dwaHdqZ2dyYWlRZjc3Z2tLdFBjY09heGVUV1ByMGNEM2Z2cE92djRoQWpaczhMY3l0aFBNOXA0UlZDQ1hMTGtnRE8wTkl2eWlCemx1ZThIT1Q0bzNISmZfYTU1UkxEZGdvN0tyNHUxaUVrdFF0Z2NzalJFaDhjcUVFdGJfTnRiLVVGT08wYWtlZHpjOVhHaTNFQjYyY25mRV9XLU5jUUE5YmFsY2pVV09pUjhwNWFMWi1JMFpGUnNHQVhlaXdSbHpGQQ?oc=5",
    "date": "2026-11-26T06:52:08Z",
    "lang": "fr",
-   "score": 27.89,
+   "score": 23.87,
    "tickers": [
     "TTE.PA"
+   ]
+  },
+  {
+   "title": "SharpLink CEO Expects Ethereum, Bitcoin Rally After Anthropic IPO, Points To 40% ETH Jump That Followed SpaceX Listing",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSDdfTVdoNVRMd3liZlNQV2pHZmIyWHJ2MG9Mc3dqd3ZMNVhqRHMtbUtfR293ODg0T0ZuMDBXTlp0VThVODlNVHV2X3NLYVAxMXJCalRvY0plbDB4UHV1SUE5M0t2ZE82QVZDY1M4cUFZSF9YR3JlWFJTVEl3LXJJMW1WdmdCbExSaWRHd3FLTFBLSXRYOFR4eUVvREo2MmppOXNIX0pR?oc=5",
+   "date": "2026-11-29T11:10:56Z",
+   "lang": "en",
+   "score": 23.64,
+   "tickers": [
+    "ETH-EUR"
    ]
   },
   {
@@ -207,9 +350,31 @@
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUk9sMGlNbFMweTdweU5zNjlORnFOZFVFS2FVbnhNX3NuTEZJek1fM3dvdjJ2N0tiTk9DRUZWWC1FeUhlZFJ4NUY2dnNkbmNuZG1PUUdDQ3lVZUQ1ZmQwSm9saUROSzdaS2cxdDUxLXBETFU2Qmp5VHh2b2kwRnZaaU94UFNmUFNudXFNTllPWDU5WERqR0N0RzB1c1BWRkxsS2tsQ2RDMWJycng5bmt5dWR3bHd4aS1zOExYSU44dHhIMklueUN1Yg?oc=5",
    "date": "2026-11-27T20:15:29Z",
    "lang": "fr",
-   "score": 27.23,
+   "score": 23.2,
    "tickers": [
     "DCAM.PA"
+   ]
+  },
+  {
+   "title": "En Asie, les régulateurs tentent d'arrêter l'hémorragie des marchés",
+   "source": "Les Echos",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWU1MUy16T0dpVmRVYVdSeXFOcHB2UFJ2bzlvTkRjbmVDNzJlWVhoWTZYYndfZU9obVhPalptTHU4SndrUDExTThzNC1SZnd6MmhLc1U1TktSR3N2dHVqbkh2U0ozY2o2bjZUQ2ZFa3dmRlZXQjFEaUFCdFJHRmJmOFJUNVFpSVdTank0YkJLSUhzR2lmVEd6X0lYSGVPYm5pWDB2R2djRkl1ekxzUUtKY2dCTzlJeTBYMWRyT3RzaUFiczI3ZUJtVnBrQQ?oc=5",
+   "date": "2026-11-25T14:25:31Z",
+   "lang": "fr",
+   "score": 22.84,
+   "tickers": [
+    "PAASI.PA"
+   ]
+  },
+  {
+   "title": "Les marchés asiatiques rebondissent, la Corée du Sud bondit de 6% et la Chine progresse",
+   "source": "Investing.com France",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZmJMMzFaNXhLSTJFeVpJRGpPVEp1S2ZRLU01OTZsb2FfLWpHdDhhaGxaT2Fvd3pHVlJtQ3ROdXhLQ21yV0JXeE5uWXc1cFd1N3lfLVVENnVfM3ZTaEhseXhYeU5OQXF1TGc1Q25ZeW13UG03SmgtV1ZLMlB0Q2J2MFZ5bTQ5ZjRUUTBaN3JOMndvZWFRVnlMekdQVlQtQzlhUnRfbzlCcU4yUkhxbFZ4cE05TXBsQU5sUGhFRFRfUjhqLThxQll2ZVFOUi1WdEd4c2VfMjNR?oc=5",
+   "date": "2026-11-30T04:11:00Z",
+   "lang": "fr",
+   "score": 22.7,
+   "tickers": [
+    "PAASI.PA"
    ]
   },
   {
@@ -218,18 +383,7 @@
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQk8yaERRMjljcmxPSFd6VHFkYTFOWmJqQ0hzVlVyMjZybjIzcUc0WDFxWGhqc01rbEtDZEFsaWRfSGNHMV9nakVDSm53V2RBZjFJS0xtM2xYMmViYVg0bjRVSThlR05MSjc0MWxyQXhDRVpjNmYwXzBfMUV2WW84MlZQa3hhNkpCNzVEUHpmbjlfOTFBb1VmVG04MEtKbjUtNlNoa0pUT3lPSEJEajZzNFljYWZfYTQ?oc=5",
    "date": "2026-11-27T09:17:41Z",
    "lang": "fr",
-   "score": 26.54,
-   "tickers": [
-    "DCAM.PA"
-   ]
-  },
-  {
-   "title": "Global stocks rally as investors shrug off U.S. tariffs and AI jitters to 'fish for bargains'",
-   "source": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GdFlPeWc1LW1ZQjR0SE5YTU9DSXZ6Qlkxa1RkUGJkX3lkbGl2aDd4MmlUc2k1Z1QtNFBjWDlyMUNGRS16MzVoeGFLYmRXQW5vNFM0aURPbHdtcUxETm5zNUllcnFfY29W0gFuQVVfeXFMTXhrRXByTEZhMDA5REEzbmF2X1RBTTZhNU13bzhRaEV4d2E1MUFGaWw0MHhtem9YbVVDTVZyRHhDRlNXSDhBRmk1eURWdjBlVDJjTnpNSkJzbGJ0N29jXzNZc1RBbC1tTktqc1JxZHc?oc=5",
-   "date": "2026-11-25T23:48:51Z",
-   "lang": "en",
-   "score": 26.45,
+   "score": 22.52,
    "tickers": [
     "DCAM.PA"
    ]
@@ -240,53 +394,20 @@
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUk11WlY1VnlwT01PWWxOc3F3VDdTX2dqcHFTMkliZjdCazZlaHl6cEx1WXpTVnZIbDh2bFhQTFlkNjFoTlFMdDRNenc1ZWxKTGV5VFc2S3ljQjhzREV4bTU1b1NfWGU5UDVieWtWMUI3SXEzb2Q0akxXeGdjXzE0T0JuLTFyVmxfbVozbE9nMHc0WXdkZFZhMEkxd1ZPZDFYOVQ5ZTQ0MTNvbnZoWGNOV29IaFJQVk9IUWVTOWRB?oc=5",
    "date": "2026-11-27T10:00:00Z",
    "lang": "fr",
-   "score": 25.58,
+   "score": 21.56,
    "tickers": [
     "ETH-EUR"
    ]
   },
   {
-   "title": "Ethereum's Glamsterdam Upgrade Scheduled For December Test",
-   "source": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSURPZlp4VXloWUFOdmFXMndWbm01eDJiZTI4QUhkbEtRODRjcFZiUVR5Wm1zeGhTS0V0bmlFNmRwYmdWY2JOcTRrYnZHMDZETjh4emx4VTAtOXRIYko4bVRLX01EVFg0bWJJeEtqMENLU1lWeXE0NUlHNVQ4Y09MX05qVG9MOGpDdnlCd2pRV2RuU0liXy1kRnd6SDdKX2VCejBfS2lrQ0o3Y0ZWRlV6MFVodw?oc=5",
-   "date": "2026-11-27T14:59:00Z",
-   "lang": "en",
-   "score": 24.9,
-   "tickers": [
-    "ETH-EUR"
-   ]
-  },
-  {
-   "title": "Air Liquide mise plus de 100 millions de dollars sur le Midwest américain",
-   "source": "Boursorama",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbjVlVzZON0NsN25iR0lGWk9qRDR3RUxmcFFKYXNWb2tqYkJDT1hmMmxXUzlkd2VDQmwzZjFPWWNTLTJzUHBnWWJ5VnFjd2UzdUc1dzZSZjQwN2FvZVotZWkyTmIwR0NfbHRiYWo4UGlCVWNFR1lNR2ljNGdTMWRFa0hka29FVG0zc3lFVk9uNUZ4WjBQRzdhVFE4SF9TV3VkeVFaeDNCdmRYalRVdFFROV9xbEtYY2VhMzlWUnFrTkQ1Q1lhS2JQWmpNc2pEbmdWTDF4Q3ZRUjJZZ3BUX3VFY1lFMlVvYnNaeXVv0gHrAUFVX3lxTE9uNWVXNk43Q2w3bmJHSUZaT2pENHdFTGZwUUphc1Zva2piQkNPWGYybFdTOWR3ZUNCbDNmMU9ZY1MtMnNQcGdZYnlWcWN3ZTN1RzV3NlJmNDA3YW9lWi1laTJOYjBHQ19sdGJhajhQaUJVY0VHWU1HaWM0Z1MxZEVrSGRrb0VUbTNzeUVWT241RnhaMFBHN2FUUThIX1NXdWR5UVp4M0J2ZFhqVFV0UVE5X3FsS1hjZWEzOVZScWtORDVDWWFLYlBaak1zakRuZ1ZMMXhDdlFSMllncFRfdUVjWUUyVW9ic1p5dW8?oc=5",
-   "date": "2026-11-24T17:06:00Z",
+   "title": "Présidentielle 2027 : « un traître à la nation », le tacle du communiste Fabien Roussel au patron de TotalEnergies Patrick Pouyanné",
+   "source": "Le Parisien",
+   "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNbUlEUzRPZUQ2QkhzQmhHODVBRThMOHNRclR3OXE4a1FpalZ2SW4tbUdORm5xUGNWUEdwQ2FQNTJBWXlFOU1mcFQ2S2NrYkV3ZEU5LTY5MTN6QU54YzBEd01qd0phbXZIc0pZZkVMYTdQallXa29LbDNlT2QyVGFNQnFSdS1KYWJkTnVsUGM5QW5RZGtES0dGOW1EQ19HSnU1UGY4T3Naa2VrTUY3bk53empKWGc1LWRXV2xPLUo4TlN6NlZzS3FhZFJkbk82ME9LcVhSME1FeDRqdTVBNVY4X2hJQ0N6VHhpZ0lGc0hTY3JXcGh2STZhM2puRGJzbXBQTVdlRDhHZmhTRXJYb3BMcDFkd0tKRFJ0ams0R081cFJmUGttSHpMVXhQdkp5ZEZSVWEzekFSRmF5Y21QZ2c?oc=5",
+   "date": "2026-11-30T14:34:04Z",
    "lang": "fr",
-   "score": 24.53,
+   "score": 21.35,
    "tickers": [
-    "AI.PA"
-   ]
-  },
-  {
-   "title": "Air Liquide investit plus de $100 mlns dans une infrastructure pour Airgas aux USA",
-   "source": "Boursorama",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNUXFPRmIwdzVzbzRMZFpZVmQ0S05naEx2amxVb0tlSXVNaXZHUm5VZkxPZWkzUzJTM2NZUkhIS2ZFS1liM3Y1V292aGxFRHRzMXBmNEVYRGt0MTc1WE56NDZORFRXSUdiMGlMMjIzX1Z4Z2pWQ09uNV9tMXAwa2R3d3NGRDZWQW1ka2dwSExMWVkybDdKdmZ3Z2kxVW1jWjdNWHBBdU1qOEpSWkZ3ZkptVloxT3d2MXdYYUhPaXhyakIzU1RybkRxWmZUdlE4N0VDX0ZxV0RfX19CNUcwa1h3S192bVNqMjMzZ0ppU0lPQ0zSAfYBQVVfeXFMUEtUbkhxMlktN29KTlBFcVRUcDFCZW1OeWo4US10VENmb0dWdjIxUmdIWGNWNzNRRE5ZWTl5bDJCdmV5MlR1VTdwWEVfV05CX05rQUo0TGthTUEzWVRmXzRTZUdPYzFiWmR3dnZaeXdwV1VyajdiS1Q4dEVDYkZyNDVNM2tRVi10bHYyckN4UFNfNDdXX3h0bWp5amVNXzlzZUppZGo1TnBOcHQyUFZtWjM3SVdLazNHUF9JdXJBMTJGdE9Bbk80RkM3b2tjWTFBX1o0WUV6QktDeHEwR1dNZGhfZmV5ZTdPbUF6Z1FkazAybGZiZmpR?oc=5",
-   "date": "2026-11-24T16:52:21Z",
-   "lang": "fr",
-   "score": 24.51,
-   "tickers": [
-    "AI.PA"
-   ]
-  },
-  {
-   "title": "Action Air Liquide | Cours AIQUY Bourse OTC Markets",
-   "source": "Zonebourse",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fQXJFai1wZUFEYmpFaUhEV0lXYzJLR1JheEtZbU9neVB4T1REU0FZRmJ2ak5fT0tvUmEydGFyZjJZVkVkVXEtYWZsaHRzWTZGcGlfUHZ6b19Id1hUaFZnU083OGlLa3BQOU1TZGc3bw?oc=5",
-   "date": "2026-11-25T20:59:59Z",
-   "lang": "fr",
-   "score": 24.27,
-   "tickers": [
-    "AI.PA"
+    "TTE.PA"
    ]
   },
   {
@@ -295,31 +416,9 @@
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOU1hYTEgwR0RYQUdPU0hSVkVfZzJBRkd2cmduVzlPMnRtRGdkS0lJdnJVUWpPeTA3cjAxbTVFaVJWVDVMRzhDcVNHa3dZSk02SVdEYjVvaWFGbVl1VkotTzNLak93X1ZIMXVWMUJyT3ZjalhlU2t3ZUFUZ3hTNDlHVWUtVVoyWGxYa3l4MXF4eXdxRTBGcmtMWmtCRGlaQjNLRC1XdzZWNzdUdzhUaFVTd1FUSnJkNGhlcC0tajBJS0VmV0l3Nnc?oc=5",
    "date": "2026-11-25T17:13:17Z",
    "lang": "fr",
-   "score": 24.04,
+   "score": 20.01,
    "tickers": [
     "DCAM.PA"
-   ]
-  },
-  {
-   "title": "Les Bourses mondiales sous pression après inflation et droits de douane",
-   "source": "Zonebourse",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZjBpVHdGdFNxWFVrdkVuYmZuYllNNjhNSE4zVkNHS2dxZkNIc05NSkFqX3Y3MnY1WlBXQktwUkF6US1HX1lvb25lQWVnV2E4anZaeXQzajJVWnk5YWxmTzRrcUs2ZENSWnQ5S2V1UGVCbHI3S3c4SFlrLVQ1c0NXWDEtNF9VZTJjY2pubGtJa0FGdXoxTjBNOFdINDR6bFl0cF9NSktvcW9QNjBrX2EtTzJnN3U2QUkxWTZ3SW11SWpwZ2IxYmwzb1NGUWg?oc=5",
-   "date": "2026-11-25T15:13:39Z",
-   "lang": "fr",
-   "score": 23.91,
-   "tickers": [
-    "DCAM.PA"
-   ]
-  },
-  {
-   "title": "Le retour surprise de Jensen Huang chez Nvidia fait aussi flamber les marchés asiatiques",
-   "source": "Le Figaro",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOd1FYZ3E2eTRYeGxFYTNsZEJJdHFTSkpoZ3B3MmZYd0FHZmFkUFJUdjI2SDc5ekptWFVEd0RGVWRyRWJnWGdGdngzcDNvSGxvMGNXQ3lENzl4akJiYjNMNFp6aG5VdWpMa0xlbVA2TkVOZnpETU5EaHJsNmRnRzlmb1ZhclNHT240aWUwa1pvSmZXRXg2aHI4Y3MxMHdPbTgwSWFCS2Mtdk8xNkxLZUhIRS1vek1GMUpFYUkyREV5TVNoMHlSTnl3azRQQUJhWU13R3BkTEFR?oc=5",
-   "date": "2026-11-24T06:59:47Z",
-   "lang": "fr",
-   "score": 23.9,
-   "tickers": [
-    "PAASI.PA"
    ]
   },
   {
@@ -328,194 +427,95 @@
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObTlvVEhsTWc5eFQyMUM2bWlhbXZGVC01M3NFUmd3UElEaWY4c0JjcmMtbGlzbTVkem9ZVURqTjZjbWROTmpmMTIxd01XbnlZcTJNZ2JmUm14aWlmX0tOazBVU1NCb1Mxano1MG5udVEtaEJzN0IxS0x2TUxEWUlpTjEzNnBxZ2dCN0hPS0t3YWs0U0hMMHZwcA?oc=5",
    "date": "2026-11-26T21:36:21Z",
    "lang": "en",
-   "score": 23.81,
+   "score": 19.79,
    "tickers": [
     "TTE.PA"
    ]
   },
   {
-   "title": "Ethereum et Stellar désormais reliés par le fonds tokenisé USDY de 2,3 milliards de $ d’Ondo",
-   "source": "Boursorama",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQeldVeGxueUp0WGJaRjJ3VjZKWU9MQk5IcW5zVTd3WTl4alZQZklmSnFqLUFqdWtLVW1ldFBWZktUVTlraHJqdWQ4ZnpyUFI2TEROVjB0ZXhPd2R2YWt2ZUdJLTBua2ZtdzNTM3FTam5TSkZ2UEZQbGY5R3pVOXpnZE1DclhfRklFalJCYUpVcldfZk1BNVlZbXBsVGxnb1VKZzBab05zRUUyQVNjRmhfOHBwbmlzcVJrb0plZVF2ZWlIVzF4Z3pHTi1mbmdhTzJDZXEtVEZxTFBaWGpIUWZaNXQxY0JVejNQRjFLZGppcThYUktmaXYwU1RPbnXSAYICQVVfeXFMUHBoY3FMRFJndVF4Ml9obVJnUHliWS1waHdmNjExT3JCMVNMNlNFTzZGa1oyYmI4elNfU0tqa0FiY0xrcDZ0TDItbVhSdW5tbjNmWktTN2oxVmM4TTd4V1dRQVBRand5VmdVSGdCX0tzRjNnVlFlSENpZTdhOF9BaEFTWHdHdzNRekZDTDBuSWUxWVc5R2xoWENuLWRBd0g1S2xKVXlvaTJJakZzSUZQak5RNVlvR3lOR3l2VXZJdVA0SHQ2Q3ZqSUx4cmtsNml0SjMyai1ZNUJ3SW9iQTRvM25WazdMNGhpVmM2ek1sWGRCNS1JYnNRdnNveXZsQmxCaGxR?oc=5",
-   "date": "2026-11-23T17:05:39Z",
+   "title": "Bitcoin, Ethereum, Solana : Les parieurs ne croient plus au rebond",
+   "source": "Cointribune",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYTVRZkVRRXFXNmVRdVp6MW9MZUphLVlXb0NfaFdOOEczbXg4TzNIT2FlcHJoNzhoMFRWYm1BNk9nSng1Nnk1OHJtcmJLYkdmQ2U3dW8zSENQY3lWMjcwUWZ5ZXFBX1B4UElqSWdLQmJYbzI2QlR3eWZFWndIZC16clZlTVNBaGFfb3VrSFc4dU14VTVtd1E?oc=5",
+   "date": "2026-11-29T08:30:00Z",
    "lang": "fr",
-   "score": 23.03,
+   "score": 19.47,
    "tickers": [
     "ETH-EUR"
    ]
   },
   {
-   "title": "Why Is an Ethereum ICO Whale Selling Now, After a Decade?",
-   "source": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTzNSNUdQVDlWOHNsSWoxbnNmMUpxU0pmRkpJVDVfRUlSa3RuV1RuaVQ4MDRxTFB1QnZTNVVYTXJVVWFWSnozUFBGTzdNM2Vib2xJaWFhdk5fUWRPTUtycEdCWnREaF9SQWxyREhzM19qSUI2aFp2a0xiVllsVWVZYUMyb05iNWVKZjZJN1dsWWhrcG1RbFBaeUhSYw?oc=5",
-   "date": "2026-11-26T08:38:26Z",
+   "title": "How ExxonMobil Stacks Up Against Chevron, TotalEnergies, And The Rest Of The Oil, Gas And Consumable Fuel",
+   "source": "Benzinga",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNd1d1dFlIbXdDWVVBNmVLa0ZQOVRkTDB4Q0JmMVBvTGpQcmg2VC1oUER1azUwcDdtY1BYZmRtWXNkeEJSTWJveDlSVUNGZTAwU2ltZ3EzZ1dLY0hDV0lDSlZsTGNZcjh5dVVTd2JFOEo0TG02ZEVhWEZlZTVuZ3lzd1Q1bXlJa2haMTQ1Q2t6Q3N1NDlzTjlvZkxXcnJmQUxicHZtaUVVWGwyUGZwcm1CYVYwMnUyWTloX3YwOHd3NzNXdnZNYko0QXlYV1M2R0VxV1R5N2hCZVlOMnVvY3hsT1JjR3pVUjR3REdJ?oc=5",
+   "date": "2026-11-30T14:30:40Z",
    "lang": "en",
-   "score": 23.0,
-   "tickers": [
-    "ETH-EUR"
-   ]
-  },
-  {
-   "title": "Les portefeuilles Ethereum détenant 72 milliards de dollars en ETH sont menacés par une future attaque quantique",
-   "source": "CoinDesk",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYkNvSTl5UWFsVDdqVjBrMFZiRlAxcFRIbFZzWTJWR0Vfc3AxcDY0cWQtOEIwSzhidFk2ekZlaGZFWWtKSmVpUHJhMEFnbkpfZTVJQmw4cmV5ZjVITkU1Z1BkY00wdlVuNFlFcVlMTWRzUE5OMnYtV3B3UE1tQWxxeERvRkRCNkxsNGNyQktJVDhmdHFkQnhfRmN4OGdMbUxXYTVvNUUxMHVCZGlPQTNxWk54Wmk2cGR5YU9RUktlLVo3RUE0OEVYLTN5aTloZw?oc=5",
-   "date": "2026-11-23T12:49:33Z",
-   "lang": "fr",
-   "score": 22.76,
-   "tickers": [
-    "ETH-EUR"
-   ]
-  },
-  {
-   "title": "How Low Can Bitcoin, Ethereum and XRP Fall? 4 Price Levels to Watch",
-   "source": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNkRVNGNzVGhON0VqWmRjeEd2Z3NqX194Um92OGxiMXRybVo4SnNuVEpQNzRlUVR3R2RDNmthdDcxbVFHN2V5RElxTXB6TWJ5ckhJOXg0YWM3THV4U2Fpc0VsaXE5eFJBakdvVFlPbmp4dE5JcHZBdEpkN0I2YzBGRXlTeFdWR0R4TTZMSWlIWUdQUmFveHpXdFZR?oc=5",
-   "date": "2026-11-26T01:37:00Z",
-   "lang": "en",
-   "score": 22.56,
-   "tickers": [
-    "ETH-EUR"
-   ]
-  },
-  {
-   "title": "Les Bourses européennes montent dans le sillage des marchés asiatiques",
-   "source": "ABC Bourse",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTHl6R01neGY4VzVPbW9wdHV1NllIcS1UYTMwZ0N5WlcxRDJENmozX0FKZlpjWUlHb3NBdHVzd1ZKUG1MdEVXdkFGZXQ4Smo2SkVEdEhxcVI4NXFMZldZTzZaWkxZR09ERV9nTDlZRzE5Z3RXTUtRUm8ydVlONmxIYTBrZko0dkRNbG5Sak0tSm1KQ19HZUo3QXYxa0hiVDJoMVJSeUphc09FbXVqa2lSaA?oc=5",
-   "date": "2026-11-27T08:38:43Z",
-   "lang": "fr",
-   "score": 22.5,
-   "tickers": [
-    "PAASI.PA"
-   ]
-  },
-  {
-   "title": "Rebond durable en vue sur TotalEnergies ? L’IA propose ses plans de trading",
-   "source": "Investing.com France",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVXJIMFF0NlBXNEk5Uy1CNW1nekZPSlNBOTRiNG56T1U4b0w1V3hpd0l4RmFtSVZ2WXRSRWNTdGYzNHJvZWVZM1doMm5NS0ZRWFhtZ1UwdjlnZ2VEWW52VlBvdWFpTy1iM09FVGw5U0JpdGt3dklrd2lGbzNIMFRsMTlQRlZsa29mQkNFT0VBd3M2emZacERsSEZtWHpfd1NoUlFkdEJ6RzNESFpOWEN5ZkFHeVBDWnQyYWlpUGVIMWMzTU5GRlhFWA?oc=5",
-   "date": "2026-11-27T08:01:00Z",
-   "lang": "fr",
-   "score": 22.46,
+   "score": 19.34,
    "tickers": [
     "TTE.PA"
    ]
   },
   {
-   "title": "Ethereum treasury firm BTCS sells $43.8 million in ETH to cut Aave debt, CEO says 'we do not take this lightly'",
-   "source": "The Block",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNZzM5RDcxTE9xaml6X2RsLVUzcVF5ZVpvT0QzT09Wb0V4QUJ0blJtQWhCeDdkYThCYW85bDFaTkNWYmhERmtpNW1LQnBWSWVLODBhUW9MbjBtVlpTcTVudDhqZWh6RDZYS1RnR3VSaEpkR1VsRFVYbGxJWU85cURGQmVreUlSczR4SkhSLWxkOU9iMWNoM3ZNeHlMTmJNamV1TVZfWEhDcTdlTjVjWFc1M3VGcGU4OUJmLVk0NDlRNDRuVTkwVU5lRklaMHExY2M5QlRYUEdiZTVmT01hRDI1NnplZWE2NnYxTzRpRWtR?oc=5",
-   "date": "2026-11-24T15:27:00Z",
-   "lang": "en",
-   "score": 22.43,
-   "tickers": [
-    "ETH-EUR"
-   ]
-  },
-  {
-   "title": "Marchés asiatiques : l’euphorie retombe et les valeurs des semi-conducteurs dévissent",
-   "source": "Le Revenu",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcVNwdlE4MkdTRmRuX0pnd1FpVkl6aTF0aGNneDJqa0dSRjRnYm05TmlKNmpRR3JJZDVZV1BmM09aRzh3SnVmNjhpdTlzSHpncXBiaEVwMkphU3ZlSjV6dGJZZWpCdDFhSnJSVm9fLW9mQXN2Mll1eFkxVU5WQkJKUXg0UVdtZ1RqLWZqVHFmM05qU3Z0d1k4Yld1Z3lyQUdZX2h5LTV4aUdWcFppUWdFbks1RVZkc2k2MTNfYVF5SkpJZFVCTHRuMkVtMTdSTVhGeFE?oc=5",
-   "date": "2026-11-25T08:10:00Z",
-   "lang": "fr",
-   "score": 21.47,
-   "tickers": [
-    "PAASI.PA"
-   ]
-  },
-  {
-   "title": "TotalEnergies SE conclut un nouvel accord avec Continental Resources, Inc. pour développer sa production de gaz",
-   "source": "Zonebourse",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOV1VQWmpjYkNGb09UY1VwZjdvQjV1YWRhYXNDMHhQWWZKU0lHN3BGdUZSaExmOEpLZHVBVnk1NS1VRTBSdjViZHpQM0dqM29NcGgzR0lWNTZjb3pYUUl2MFZDdFN5eTJUakpCaG5Mbm92Xy1FOTdBNmRzbFlEUlJhek1RbDJvV3NHZFNWVkZZYVdHWVVRejdiZVdJYjU3b1FJYkxaQkszb2dxeU81cjJVcnBLU05NcTF3NW5iNWxGWUVOcVZoYWtFbW5TaDRiQ3FJWi04RHVTZUFxTEZtT3MtQ3hCVmw3a29sOG5odnBaZG8?oc=5",
-   "date": "2026-11-23T08:05:28Z",
-   "lang": "fr",
-   "score": 20.47,
-   "tickers": [
-    "TTE.PA"
-   ]
-  },
-  {
-   "title": "TotalEnergies renforce sa production de gaz naturel aux Etats-Unis avec Continental Resources",
-   "source": "Zonebourse",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQaENMMW9nWjlrTC1uekxYazlCUFVGRHlza0F6QlBtTGJtOF83ZUdZbDU0dDVndGo2VGVTajdmUXJVVTY0TzJ1cnc2OGtmYmFkUVRBMUJuRVoxMUFmYldUcXZFMmliZU4xTWE5b2FVTjh0ZVZtU1VfUThaREkwUERxekdoUEVuR0pfV3ptNHlSeks4Q3VEcE05WUppZ2pIZFdTSUhkSG1TbWNhcXNTTUxQTXc3czJPWWRrZl93Z2g4ZnNMOVR4LS14SW5QUlR4WHJuMXU0dHpqeUQ1dC0xTFlxeWxNbnFmRXNXcVE?oc=5",
-   "date": "2026-11-23T07:48:28Z",
-   "lang": "fr",
-   "score": 20.45,
-   "tickers": [
-    "TTE.PA"
-   ]
-  },
-  {
-   "title": "TotalEnergies SE: Disclosure of Transactions in Own Shares",
-   "source": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb3lPa3ZXMUFTZTI4YTJ5OXhfRXJTRGN6SzB4TTdjZUhGSUdicHg0amUxT3JZQWxfcHZYTG5la2JubjVzZ2pZY3dUb1BwLWZyNlN1cmw2dnhGdzJZR1laSVlnelNUREplNDNJSDFXOWh2czR3Z1VCUlB1WFRleTJuQ1hBbkI4Q2pKX0cySDBsdE10Vk0tbWxNZXVMaWFGbFRwS1NPZGFPNjJCd1hLaXc?oc=5",
-   "date": "2026-11-24T07:00:00Z",
-   "lang": "en",
-   "score": 19.9,
-   "tickers": [
-    "TTE.PA"
-   ]
-  },
-  {
-   "title": "TotalEnergies (ENXTPA:TTE) Expands Its U.S. Natural Gas Footprint",
-   "source": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS21zdEFiRG40TE00VlBVbWxiSUprZ056ejJfSjBzMWU5SjF5dkxPZFM2ZXFNMWl5RWVhdkY0ZExPQnpLTTdCRUgwZ0MwSFdlOWh3aDh0MHJCakdmdEx3MzVfODVaRDQyZWxjcDFWN1djVDM5VTdfZ1gyZHEtNGREUzZzWm1DUF9HYXM0anpaWGhpamlILXc?oc=5",
-   "date": "2026-11-23T18:11:54Z",
-   "lang": "en",
-   "score": 19.1,
-   "tickers": [
-    "TTE.PA"
-   ]
-  },
-  {
-   "title": "$350,000 in Shell, BP and TotalEnergies Could Pay $15,000 a Year in Dividends",
-   "source": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQmhhNDZFLVlJWmJxZHhVNzlyejVkSjF0NmR0T0IzcDZadUJER1BDWjRHSUV1YzF6Q2lxTjJVS0VDNTFacmJqN19SWXQ2RmFuZG9hRjh6VGV6bHF4SkFWSVh3bVVJN2tCN2NWa29yVHp0dkRaMlBZU2NjU201UnNwTnItcjV2X0VmVU91OVdfVThwWkZ3emZqalNNWQ?oc=5",
-   "date": "2026-11-23T12:17:51Z",
-   "lang": "en",
-   "score": 18.73,
-   "tickers": [
-    "TTE.PA"
-   ]
-  },
-  {
-   "title": "Air Liquide shares up 13% over three months, 1.8% below their record",
-   "source": "Idéal Investisseur",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWnVfWDZnYUNvS2dZRDI0Y2ZsQUN0YmFyZklMUE14NFV5MGpzNzdUTWdfY2NkSmp6czJFbVpZV29DSEVabVkxQUZZSTBIWi1FLWg5MmR4c1FfWDdYaXN5cGpQTFU0WFNCSmRrQW1STC1feDlET1R3UHFEdzlDMmVfNGlpbHgyS0psMXd1T2R3SlcxenZudW9QbGx1eC1NQkJYMlg4UjFwZU4welU5dThxakIyLTkwcFI0R044SmVwZGEwdw?oc=5",
-   "date": "2026-11-27T13:02:00Z",
-   "lang": "en",
-   "score": 16.77,
-   "tickers": [
-    "AI.PA"
-   ]
-  },
-  {
-   "title": "Air Liquide stock: JP Morgan reiterates Neutral rating",
+   "title": "Air Liquide stock: Deutsche Bank raises target to EUR 212",
    "source": "ad-hoc-news.de",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVHN2a1o5VGVpWHJ6WUFjaUxrVDM0RjFWMkp0M0R4TDdiWk1qaTNPVlEtZUhqSkJ0cGZIV01nZExITkVUSG1ha045RzAtTktoQzk0Z25seUxscmtSbEFOU0tjbERybE9BWldMZ296S2wwaEh6aUpTNDZYTW10d0V4cWxFaW02T2hYXzRNdExCY2ZjWEU1YjdscTIwR2hGRWZYRkdSOEN0eldZOFRkdHR0eE56dzJNMVE?oc=5",
-   "date": "2026-11-27T09:13:51Z",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPREEtZ2YtNjEtRGtsMDdXNU9uaEtaeGoxVDdyTl9vaThRZlRxaHRnUm5aZ2l2d1FQQUU2THR4SnBJb28yM1k3dG5JNUxaMzRscDFxNlFLRHNnNFc1Q1dtTkR5Z2phb1NiX0xLU2ZhS3BMd08yMGtPV0NPb05jUldScjZOa25GYmtVY2JFV0pKRXhTcmU1anVVd25vSmtONnV5SUYtaldVUWpybDZGQ2xjSXRrLS1kZzR5RUtZ?oc=5",
+   "date": "2026-11-30T16:29:22Z",
    "lang": "en",
-   "score": 16.54,
+   "score": 17.47,
    "tickers": [
     "AI.PA"
    ]
   },
   {
-   "title": "Air Liquide (ENXTPA:AI) Stock Could Be 40% Overvalued As It Expands Its US Footprint",
+   "title": "TotalEnergies Acquires 450 MW UK Solar and Storage Project from RES",
+   "source": "ESG Today",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQUhzYmZsVXZEWUluck9aU3FiUUdQeGdmVTg3OUk0YUtLMjZVLUhvRWtLejZscVZpXy11dkNQa1NaTHQ0MnVxV0JDb2ZrZWVUemtyM0lPd1hzX0FMRnY1aFpqU0RTWS1pc3BSOU01ZUlUQVl1TllsdEt5Q1RMXzdQSUYxOGxndEtMY05OOWFmby14RnlVTWo3NA?oc=5",
+   "date": "2026-11-30T14:48:45Z",
+   "lang": "en",
+   "score": 17.36,
+   "tickers": [
+    "TTE.PA"
+   ]
+  },
+  {
+   "title": "TotalEnergies and Eni using carbon credits to hide insufficient climate action, says report",
+   "source": "Sustainable Views",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRnRiZ1Rvci1IbE9mTElOT2pRQmN4M1NpYmhiQkFRc1VTd21RYTlkMk5zcEdEYktFN0JlRUEyeEtOSmhjWmFDZzdLdHBuVFlYcWJfcjlQV2hMQVQ0Tnlvc2Y0V1pNV2hic3I0Z2FubHlVRHVrV1M5bnlZeUxKQ2VaRjZUWklZSF9XMHRkZTgyc2NfWkU2bUV1bGdjZ0dLTUxwY0NNQl9CY1ZXblgxNXRaODNDdFdGQkdkWUs4ckY2b1JrSlpub0wzdWkzX1E4QQ?oc=5",
+   "date": "2026-11-30T12:38:03Z",
+   "lang": "en",
+   "score": 17.23,
+   "tickers": [
+    "TTE.PA"
+   ]
+  },
+  {
+   "title": "Air Liquide shares up 13% over three months, upgraded by Deutsche Bank",
+   "source": "Idéal Investisseur",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOM0RUNUlUZlVWRDZfbXFwTTE1dldJSm5tYUVaRnJNMm9tVmU4Y2IyMUdGdGlrcWlUel83bFVKaGExTnhBallDNHVOUFJuLVhFNEhNTjhEZzBKR3VQZGFtUU5OM090MDFsZ1VvSTJBMDNDZjdReGhweHhMZm5mRy1ubWlBQmFJMG5NcjU0cXM4OTBHaGpWcEZ3eXQ2V0xqaTNOT21oalpnR3EwcXV5dHRBbVBYYlJ2bnItaXRueFdxWkZsZEptSXc?oc=5",
+   "date": "2026-11-30T12:15:00Z",
+   "lang": "en",
+   "score": 17.2,
+   "tickers": [
+    "AI.PA"
+   ]
+  },
+  {
+   "title": "Air Liquide : Deutsche Bank reiterates its Buy rating",
+   "source": "marketscreener.com",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX0hoTTNDd0l3VVMyVzlyU0c5bE1vZmVLaWVHRVdrQnhJRGZIN3dxcU9GVkhQaVpKajNYV2RETHZ4eWNDMFBiaTU4MER6MVdrUFZOaDRnUGRZQ3AyZG03eTZtME5IeHgyaGs1STdUWXVCNVlycG5Vbk1sVnBnaGJPclp2R1pRdnZIYU1SN3RNaTIyS2MwQVJveGJEeVVNVjFieFZ1WGl5bw?oc=5",
+   "date": "2026-11-30T09:45:24Z",
+   "lang": "en",
+   "score": 17.05,
+   "tickers": [
+    "AI.PA"
+   ]
+  },
+  {
+   "title": "Why L'Air Liquide (ENXTPA:AI) Is Getting Attention Today",
    "source": "Simply Wall St",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPV1EwOGN3NDlob0hwVGQydWZ4NnhDWnEyWFk4ZEFhWWJtZmFtMm80dGRuT2FQV2FQZExuM3ktVS1jU0gzdFM5R2tlMHVhdEVNWDVFSVBNM0ZDRnlBVWpCalVjTThaT0JWd2tNNFhrcVNHQW9YeUNJLXVTY3dpTlJHNnltaVdsdXl3LTRSYkFWd0kzazZlM0JBdk1sdjExWGlMaFctMldHbzVmZnEteElrZmVoQ2dTNzlpWjU4SXV6ZlEwNm5uMjRZU002RmVPVUnSAdQBQVVfeXFMT0N4cEZ1Z3NqdFA4WUUtcTlycGVBVUJqQ2RTR0gwSHVVWmlqbEZHVG9hbzFKSnppalBiUE1vYjY0OFVtWE5WbHRMT3lXR1dqRi1IU3c0Y3VyWkw1N2tCYzh1dzhHR0hPbk9MS0Rab0N6d0RXZTEzcGFjSnVURWxoYjFvSFdHR0UzOHpvMGxRaGYydW93S1RkZmtUT20zMk0xWlctX0swTG5HMVhVa2p4ekdJUF9YSk5xbkhDR0luUU5ON29MbFAzSER4VnlUbi1WSXdMbG8?oc=5",
-   "date": "2026-11-27T08:13:44Z",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ2lMeU1TeDRCN3VtQzdOTW1NeTI2ZWJFUnR2NzBtbC1rcjdCb0EzdnM5ZVBlVzdGWHRpbkVZd0d1YWtSdlVUSlZ2dzRvREhwVk1sWVE5cUdycGhLX1l0Z2RRc29kY1lsQ2xkOUctZk5yd1ZRemkyTVF2MDlndzFfQUtkYXRneUF5WHhFVnV5MEo2Zlpsc2ptcERaQWZkTmptbHd6OThJS3J2NUV4WDI5aHU4T2EyNlhVRXNQaElkTmN5N0J60gHKAUFVX3lxTFBnM0NEZVgxWjNlc3l2a2lSTDRDTUVPZTlFcjdaSFlTajlWaldqVWtZaHdsSGcyZnRfWXZHRm81TzAzVGlrYThKbjExaDNfVnhsM3ZUaVZSejZGdFJYazY4UlM1VjRqLVpHRTBzVjVsZFJITEZKWXMzQldzS2lOMzNOYU1BYk55UmVYMzA0X0wweTdhOUE3dEpXUFRCQmFyUUpwbW54Wml4dEhhcVRtX01aZ0JuR2JxM0ZzUXE3T0tZZkV5ekI2b1hTU0E?oc=5",
+   "date": "2026-11-29T03:14:06Z",
    "lang": "en",
-   "score": 16.47,
-   "tickers": [
-    "AI.PA"
-   ]
-  },
-  {
-   "title": "L'Air Liquide: The New Strategic Plan And €4 Billion Buyback Strengthen Our Buy Thesis",
-   "source": "Seeking Alpha",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQU2RQVkVSUE4wUnNJaDNrdFJCektmcUtzMldZV1RzRDJjOEc5VE01cFJLUW1VOGxocDROdDVLZ19Ia0Q0RkhyeTBmNktCd2R1MmlBTHZPdXhEYmItbTdFT09qQ1hVQzlVcl84R2otcjhIQW9hTTlGY0phNU0tMWlpYWZOYjhFUXczdUFOTUdRWGF2azdMYlNrcUhZYTJGM3ljWmNTTnJINTdadVFwZUczNEFjSXU1M3J2NzBwZ2I1NmVNQQ?oc=5",
-   "date": "2026-11-24T14:35:32Z",
-   "lang": "en",
-   "score": 16.37,
+   "score": 15.14,
    "tickers": [
     "AI.PA"
    ]
