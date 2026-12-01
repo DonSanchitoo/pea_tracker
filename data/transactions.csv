@@ -37,3 +37,4 @@ date,account,type,ticker,quantity,amount,taxes,source,note,funding
 2026-11-16,PEA,BUY,DCAM.PA,55,348.92,0,AUTO,Plan d'épargne (estimé : 55 parts à ~6.3440 €) : remplace par le montant TR,
 2026-11-16,PEA,BUY,PAASI.PA,1,36.12,0,AUTO,Plan d'épargne (estimé : 1 parts à ~36.1225 €) : remplace par le montant TR,
 2026-11-16,CRYPTO,BUY,ETH-EUR,0.015076,25.00,0,AUTO,Plan d'épargne (quantité estimée au cours moyen ~1658.31 €),
+2026-12-01,CRYPTO,STAKING,ETH-EUR,0.00033379,0.00,0,AUTO,Staking 11/2026 estimé à 2.32 %/an,
