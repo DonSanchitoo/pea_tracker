@@ -6,19 +6,19 @@
   "value": 0.02445
  },
  "inflation": {
-  "fetched_at": "2026-12-08 05:45 UTC",
+  "fetched_at": "2026-12-08 16:47 UTC",
   "source": "Eurostat, IPCH France, glissement sur 12 mois (2026-11)",
   "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
   "value": 0.032
  },
  "livret_a": {
-  "fetched_at": "2026-12-08 05:45 UTC",
+  "fetched_at": "2026-12-08 16:47 UTC",
   "source": "service-public.gouv.fr (Livret A)",
   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2365",
   "value": 0.017
  },
  "ps_rate": {
-  "fetched_at": "2026-12-08 05:45 UTC",
+  "fetched_at": "2026-12-08 16:47 UTC",
   "source": "service-public.gouv.fr (prélèvements sociaux sur revenus de placement)",
   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2329",
   "value": 0.186
