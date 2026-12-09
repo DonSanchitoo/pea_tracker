@@ -1,18 +1,18 @@
 {
  "estr": {
-  "fetched_at": "2026-12-09 02:51 UTC",
-  "source": "BCE, €STR du 2026-12-07",
+  "fetched_at": "2026-12-09 19:00 UTC",
+  "source": "BCE, €STR du 2026-12-08",
   "url": "https://data.ecb.europa.eu/main-figures/ecb-interest-rates-and-exchange-rates/euro-short-term-rate",
-  "value": 0.02445
+  "value": 0.02446
  },
  "inflation": {
-  "fetched_at": "2026-12-09 02:51 UTC",
+  "fetched_at": "2026-12-09 19:00 UTC",
   "source": "Eurostat, IPCH France, glissement sur 12 mois (2026-11)",
   "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
   "value": 0.032
  },
  "livret_a": {
-  "fetched_at": "2026-12-09 02:51 UTC",
+  "fetched_at": "2026-12-09 19:00 UTC",
   "source": "service-public.gouv.fr (Livret A)",
   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2365",
   "value": 0.017
