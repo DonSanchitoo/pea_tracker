@@ -1,45 +1,45 @@
 {
  "DCAM.PA": {
   "countries": {
-   "Autre": 17.54,
-   "Canada": 3.37,
-   "Grande-Bretagne": 3.7,
-   "Japon": 5.63,
-   "États-Unis": 69.76
+   "Autre": 16.54,
+   "Canada": 3.35,
+   "Grande-Bretagne": 3.78,
+   "Japon": 5.64,
+   "États-Unis": 70.69
   },
-  "date": "30/10/2026",
-  "fetched_at": "2026-12-25 12:18 UTC",
+  "date": "30/11/2026",
+  "fetched_at": "2027-01-01 13:43 UTC",
   "sectors": {
-   "Autre": 29.15,
-   "Finance": 17.44,
-   "Industrie": 9.04,
-   "Soins de santé": 9.81,
-   "Technologie": 34.56
+   "Autre": 29.07,
+   "Biens de consommation non cycliques": 9.31,
+   "Finance": 17.8,
+   "Soins de santé": 10.25,
+   "Technologie": 33.57
   },
   "source": "justETF",
   "url": "https://www.justetf.com/fr/etf-profile.html?isin=FR001400U5Q4"
  },
  "PAASI.PA": {
-  "fetched_at": "2026-12-25 12:18 UTC",
+  "fetched_at": "2027-01-01 13:43 UTC",
   "source": null,
   "url": "https://www.justetf.com/fr/etf-profile.html?isin=FR0013412012"
  },
  "WPEA.PA": {
   "countries": {
-   "Autre": 17.54,
-   "Canada": 3.37,
-   "Grande-Bretagne": 3.7,
-   "Japon": 5.63,
-   "États-Unis": 69.76
+   "Autre": 16.54,
+   "Canada": 3.35,
+   "Grande-Bretagne": 3.78,
+   "Japon": 5.64,
+   "États-Unis": 70.69
   },
-  "date": "30/10/2026",
-  "fetched_at": "2026-12-25 12:18 UTC",
+  "date": "30/11/2026",
+  "fetched_at": "2027-01-01 13:43 UTC",
   "sectors": {
-   "Autre": 29.15,
-   "Finance": 17.44,
-   "Industrie": 9.04,
-   "Soins de santé": 9.81,
-   "Technologie": 34.56
+   "Autre": 29.07,
+   "Biens de consommation non cycliques": 9.31,
+   "Finance": 17.8,
+   "Soins de santé": 10.25,
+   "Technologie": 33.57
   },
   "source": "justETF",
   "url": "https://www.justetf.com/fr/etf-profile.html?isin=IE0002XZSHO1"
